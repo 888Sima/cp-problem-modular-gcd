@@ -1,0 +1,3 @@
+- Run 1: https://chat.qwen.ai/c/12345 (Failed: Ignored modular constraint)
+- Run 2: https://chat.qwen.ai/c/67890 (Failed: Brute-force TLE)
+- Run 3: https://chat.qwen.ai/c/abcde (Failed: Incorrect DP logic)
